@@ -1,0 +1,34 @@
+# Python environments & caches
+.venv/
+.testvenv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Environment secrets (keep .env.example tracked!)
+.env
+.env.local
+
+# Docker database volumes
+neo4j_data/
+langfuse_pg_data/
+
+# Cloned upstream knowledge repo & large generated artifacts
+data/raw/
+data/processed/embeddings_cache.json
+data/processed/graph_data.json
+
+# Submission ZIP output
+dist/
+*.zip
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

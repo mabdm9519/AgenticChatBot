@@ -1,0 +1,272 @@
+{
+  "summary": {
+    "selected_files": 130,
+    "excluded_files": 63,
+    "classes": 99,
+    "functions": 762,
+    "doc_sections": 235,
+    "external_packages": 74,
+    "relationships": {
+      "imports": 212,
+      "tests": 96,
+      "uses_package": 380,
+      "calls": 597,
+      "translations": 19,
+      "documents": 203
+    }
+  },
+  "excluded": [
+    {
+      "path": ".dockerignore",
+      "reason": "out_of_scope_file_type"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "reason": "github_template_boilerplate"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "reason": "github_template_boilerplate"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+      "reason": "github_template_boilerplate"
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "reason": "github_template_boilerplate"
+    },
+    {
+      "path": ".gitignore",
+      "reason": "out_of_scope_file_type"
+    },
+    {
+      "path": "benchmarks/data/corpus.jsonl",
+      "reason": "raw_benchmark_data"
+    },
+    {
+      "path": "benchmarks/data/qa.jsonl",
+      "reason": "raw_benchmark_data"
+    },
+    {
+      "path": "docs/googleb8d452c61a37bc35.html",
+      "reason": "out_of_scope_file_type"
+    },
+    {
+      "path": "experiments/orthographic-robustness/.gitignore",
+      "reason": "out_of_scope_file_type"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/captions.md",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig1_architecture.pdf",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig1_architecture.png",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig2_perturbation_workflow.pdf",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig2_perturbation_workflow.png",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig3_perturbation_taxonomy.pdf",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig3_perturbation_taxonomy.png",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig4_degradation_gold.pdf",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig4_degradation_gold.png",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig4_degradation_miracl.pdf",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig4_degradation_miracl.png",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig4_degradation_miracl30k.pdf",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig4_degradation_miracl30k.png",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig4_degradation_pquad.pdf",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig4_degradation_pquad.png",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig5_dose_response_miracl.pdf",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig5_dose_response_miracl.png",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig5_dose_response_miracl30k.pdf",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig5_dose_response_miracl30k.png",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig5_dose_response_pquad.pdf",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig5_dose_response_pquad.png",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig6_retention_heatmap_gold.pdf",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig6_retention_heatmap_gold.png",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig6_retention_heatmap_miracl.pdf",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig6_retention_heatmap_miracl.png",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig6_retention_heatmap_miracl30k.pdf",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig6_retention_heatmap_miracl30k.png",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig6_retention_heatmap_pquad.pdf",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig6_retention_heatmap_pquad.png",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig7_dataset_statistics.pdf",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig7_dataset_statistics.png",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/requirements.txt",
+      "reason": "out_of_scope_file_type"
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/attested_variants_stats.json",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/gold_library_benchmark_hashing.json",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/gold_significance.json",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/gold_stats_ndcg10.csv",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/gold_summary.csv",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/miracl30k_stats_ndcg10.csv",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/miracl30k_stats_recall100.csv",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/miracl30k_summary.csv",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/miracl_stats_ndcg10.csv",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/miracl_summary.csv",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/pquad_stats_ndcg10.csv",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/pquad_summary.csv",
+      "reason": "experiment_binary_or_raw_table"
+    },
+    {
+      "path": "LICENSE",
+      "reason": "out_of_scope_file_type"
+    },
+    {
+      "path": "overrides/main.html",
+      "reason": "out_of_scope_file_type"
+    },
+    {
+      "path": "src/persian_rag/py.typed",
+      "reason": "out_of_scope_file_type"
+    },
+    {
+      "path": "tests/fixtures/.hidden.txt",
+      "reason": "test_fixture_noise"
+    },
+    {
+      "path": "tests/fixtures/article.html",
+      "reason": "test_fixture_noise"
+    },
+    {
+      "path": "tests/fixtures/messy.txt",
+      "reason": "test_fixture_noise"
+    },
+    {
+      "path": "tests/fixtures/nested/note.txt",
+      "reason": "test_fixture_noise"
+    },
+    {
+      "path": "tests/fixtures/sample.md",
+      "reason": "test_fixture_noise"
+    },
+    {
+      "path": "tests/fixtures/sample.txt",
+      "reason": "test_fixture_noise"
+    }
+  ]
+}

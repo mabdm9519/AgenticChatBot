@@ -1,0 +1,1565 @@
+{
+  "total_files": 193,
+  "by_extension": {
+    ".py": 77,
+    ".md": 47,
+    ".pdf": 15,
+    ".png": 15,
+    ".csv": 9,
+    ".yml": 6,
+    "<no_ext>": 5,
+    ".txt": 5,
+    ".sh": 4,
+    ".html": 3,
+    ".json": 3,
+    ".jsonl": 2,
+    ".toml": 1,
+    ".typed": 1
+  },
+  "files": [
+    {
+      "path": ".dockerignore",
+      "ext": "<no_ext>",
+      "size_bytes": 187,
+      "is_text": true,
+      "lines": 20,
+      "has_persian": false
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "ext": ".md",
+      "size_bytes": 394,
+      "is_text": true,
+      "lines": 23,
+      "has_persian": false
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "ext": ".yml",
+      "size_bytes": 29,
+      "is_text": true,
+      "lines": 1,
+      "has_persian": false
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+      "ext": ".md",
+      "size_bytes": 281,
+      "is_text": true,
+      "lines": 16,
+      "has_persian": false
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "ext": ".md",
+      "size_bytes": 117,
+      "is_text": true,
+      "lines": 8,
+      "has_persian": false
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "ext": ".yml",
+      "size_bytes": 6079,
+      "is_text": true,
+      "lines": 195,
+      "has_persian": true
+    },
+    {
+      "path": ".github/workflows/docs.yml",
+      "ext": ".yml",
+      "size_bytes": 1097,
+      "is_text": true,
+      "lines": 49,
+      "has_persian": false
+    },
+    {
+      "path": ".github/workflows/mirror.yml",
+      "ext": ".yml",
+      "size_bytes": 1803,
+      "is_text": true,
+      "lines": 55,
+      "has_persian": false
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "ext": ".yml",
+      "size_bytes": 6478,
+      "is_text": true,
+      "lines": 176,
+      "has_persian": false
+    },
+    {
+      "path": ".gitignore",
+      "ext": "<no_ext>",
+      "size_bytes": 226,
+      "is_text": true,
+      "lines": 20,
+      "has_persian": false
+    },
+    {
+      "path": "benchmarks/data/corpus.jsonl",
+      "ext": ".jsonl",
+      "size_bytes": 9768,
+      "is_text": true,
+      "lines": 34,
+      "has_persian": true
+    },
+    {
+      "path": "benchmarks/data/qa.jsonl",
+      "ext": ".jsonl",
+      "size_bytes": 5220,
+      "is_text": true,
+      "lines": 42,
+      "has_persian": true
+    },
+    {
+      "path": "benchmarks/run_benchmark.py",
+      "ext": ".py",
+      "size_bytes": 6058,
+      "is_text": true,
+      "lines": 171,
+      "has_persian": false
+    },
+    {
+      "path": "CHANGELOG.md",
+      "ext": ".md",
+      "size_bytes": 14243,
+      "is_text": true,
+      "lines": 133,
+      "has_persian": true
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "ext": ".md",
+      "size_bytes": 2147,
+      "is_text": true,
+      "lines": 47,
+      "has_persian": false
+    },
+    {
+      "path": "Dockerfile",
+      "ext": "<no_ext>",
+      "size_bytes": 2044,
+      "is_text": true,
+      "lines": 44,
+      "has_persian": false
+    },
+    {
+      "path": "docs/benchmarks.fa.md",
+      "ext": ".md",
+      "size_bytes": 10312,
+      "is_text": true,
+      "lines": 100,
+      "has_persian": true
+    },
+    {
+      "path": "docs/benchmarks.md",
+      "ext": ".md",
+      "size_bytes": 7842,
+      "is_text": true,
+      "lines": 100,
+      "has_persian": true
+    },
+    {
+      "path": "docs/caching-async.fa.md",
+      "ext": ".md",
+      "size_bytes": 2343,
+      "is_text": true,
+      "lines": 54,
+      "has_persian": true
+    },
+    {
+      "path": "docs/caching-async.md",
+      "ext": ".md",
+      "size_bytes": 2002,
+      "is_text": true,
+      "lines": 54,
+      "has_persian": true
+    },
+    {
+      "path": "docs/citations-chat.fa.md",
+      "ext": ".md",
+      "size_bytes": 4182,
+      "is_text": true,
+      "lines": 60,
+      "has_persian": true
+    },
+    {
+      "path": "docs/citations-chat.md",
+      "ext": ".md",
+      "size_bytes": 3048,
+      "is_text": true,
+      "lines": 58,
+      "has_persian": true
+    },
+    {
+      "path": "docs/cli.fa.md",
+      "ext": ".md",
+      "size_bytes": 3734,
+      "is_text": true,
+      "lines": 68,
+      "has_persian": true
+    },
+    {
+      "path": "docs/cli.md",
+      "ext": ".md",
+      "size_bytes": 3329,
+      "is_text": true,
+      "lines": 70,
+      "has_persian": true
+    },
+    {
+      "path": "docs/docker.fa.md",
+      "ext": ".md",
+      "size_bytes": 4209,
+      "is_text": true,
+      "lines": 68,
+      "has_persian": true
+    },
+    {
+      "path": "docs/docker.md",
+      "ext": ".md",
+      "size_bytes": 3042,
+      "is_text": true,
+      "lines": 68,
+      "has_persian": true
+    },
+    {
+      "path": "docs/evaluation.fa.md",
+      "ext": ".md",
+      "size_bytes": 2471,
+      "is_text": true,
+      "lines": 52,
+      "has_persian": true
+    },
+    {
+      "path": "docs/evaluation.md",
+      "ext": ".md",
+      "size_bytes": 2305,
+      "is_text": true,
+      "lines": 55,
+      "has_persian": true
+    },
+    {
+      "path": "docs/getting-started.fa.md",
+      "ext": ".md",
+      "size_bytes": 7993,
+      "is_text": true,
+      "lines": 140,
+      "has_persian": true
+    },
+    {
+      "path": "docs/getting-started.md",
+      "ext": ".md",
+      "size_bytes": 6047,
+      "is_text": true,
+      "lines": 140,
+      "has_persian": true
+    },
+    {
+      "path": "docs/googleb8d452c61a37bc35.html",
+      "ext": ".html",
+      "size_bytes": 53,
+      "is_text": true,
+      "lines": 1,
+      "has_persian": false
+    },
+    {
+      "path": "docs/incremental.fa.md",
+      "ext": ".md",
+      "size_bytes": 2783,
+      "is_text": true,
+      "lines": 29,
+      "has_persian": true
+    },
+    {
+      "path": "docs/incremental.md",
+      "ext": ".md",
+      "size_bytes": 1968,
+      "is_text": true,
+      "lines": 30,
+      "has_persian": false
+    },
+    {
+      "path": "docs/index.fa.md",
+      "ext": ".md",
+      "size_bytes": 3639,
+      "is_text": true,
+      "lines": 34,
+      "has_persian": true
+    },
+    {
+      "path": "docs/index.md",
+      "ext": ".md",
+      "size_bytes": 2707,
+      "is_text": true,
+      "lines": 38,
+      "has_persian": false
+    },
+    {
+      "path": "docs/llm.fa.md",
+      "ext": ".md",
+      "size_bytes": 2288,
+      "is_text": true,
+      "lines": 30,
+      "has_persian": true
+    },
+    {
+      "path": "docs/llm.md",
+      "ext": ".md",
+      "size_bytes": 1682,
+      "is_text": true,
+      "lines": 30,
+      "has_persian": true
+    },
+    {
+      "path": "docs/loaders.fa.md",
+      "ext": ".md",
+      "size_bytes": 3957,
+      "is_text": true,
+      "lines": 58,
+      "has_persian": true
+    },
+    {
+      "path": "docs/loaders.md",
+      "ext": ".md",
+      "size_bytes": 2795,
+      "is_text": true,
+      "lines": 56,
+      "has_persian": true
+    },
+    {
+      "path": "docs/normalization.fa.md",
+      "ext": ".md",
+      "size_bytes": 2850,
+      "is_text": true,
+      "lines": 43,
+      "has_persian": true
+    },
+    {
+      "path": "docs/normalization.md",
+      "ext": ".md",
+      "size_bytes": 2208,
+      "is_text": true,
+      "lines": 43,
+      "has_persian": true
+    },
+    {
+      "path": "docs/query-rewriting.fa.md",
+      "ext": ".md",
+      "size_bytes": 3361,
+      "is_text": true,
+      "lines": 43,
+      "has_persian": true
+    },
+    {
+      "path": "docs/query-rewriting.md",
+      "ext": ".md",
+      "size_bytes": 2758,
+      "is_text": true,
+      "lines": 45,
+      "has_persian": true
+    },
+    {
+      "path": "docs/releasing.fa.md",
+      "ext": ".md",
+      "size_bytes": 2798,
+      "is_text": true,
+      "lines": 27,
+      "has_persian": true
+    },
+    {
+      "path": "docs/releasing.md",
+      "ext": ".md",
+      "size_bytes": 1903,
+      "is_text": true,
+      "lines": 27,
+      "has_persian": false
+    },
+    {
+      "path": "docs/retrieval.fa.md",
+      "ext": ".md",
+      "size_bytes": 2895,
+      "is_text": true,
+      "lines": 59,
+      "has_persian": true
+    },
+    {
+      "path": "docs/retrieval.md",
+      "ext": ".md",
+      "size_bytes": 2363,
+      "is_text": true,
+      "lines": 67,
+      "has_persian": true
+    },
+    {
+      "path": "docs/search-engines.fa.md",
+      "ext": ".md",
+      "size_bytes": 4171,
+      "is_text": true,
+      "lines": 59,
+      "has_persian": true
+    },
+    {
+      "path": "docs/search-engines.md",
+      "ext": ".md",
+      "size_bytes": 3270,
+      "is_text": true,
+      "lines": 59,
+      "has_persian": true
+    },
+    {
+      "path": "docs/server.fa.md",
+      "ext": ".md",
+      "size_bytes": 2542,
+      "is_text": true,
+      "lines": 45,
+      "has_persian": true
+    },
+    {
+      "path": "docs/server.md",
+      "ext": ".md",
+      "size_bytes": 2203,
+      "is_text": true,
+      "lines": 45,
+      "has_persian": true
+    },
+    {
+      "path": "docs/vector-stores.fa.md",
+      "ext": ".md",
+      "size_bytes": 2882,
+      "is_text": true,
+      "lines": 56,
+      "has_persian": true
+    },
+    {
+      "path": "docs/vector-stores.md",
+      "ext": ".md",
+      "size_bytes": 2504,
+      "is_text": true,
+      "lines": 57,
+      "has_persian": false
+    },
+    {
+      "path": "docs/web.fa.md",
+      "ext": ".md",
+      "size_bytes": 5245,
+      "is_text": true,
+      "lines": 58,
+      "has_persian": true
+    },
+    {
+      "path": "docs/web.md",
+      "ext": ".md",
+      "size_bytes": 3546,
+      "is_text": true,
+      "lines": 58,
+      "has_persian": true
+    },
+    {
+      "path": "examples/quickstart.py",
+      "ext": ".py",
+      "size_bytes": 965,
+      "is_text": true,
+      "lines": 30,
+      "has_persian": true
+    },
+    {
+      "path": "experiments/orthographic-robustness/.gitignore",
+      "ext": "<no_ext>",
+      "size_bytes": 445,
+      "is_text": true,
+      "lines": 17,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/build_source.py",
+      "ext": ".py",
+      "size_bytes": 6817,
+      "is_text": true,
+      "lines": 88,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/common.py",
+      "ext": ".py",
+      "size_bytes": 5349,
+      "is_text": true,
+      "lines": 163,
+      "has_persian": true
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/diagrams.py",
+      "ext": ".py",
+      "size_bytes": 11422,
+      "is_text": true,
+      "lines": 161,
+      "has_persian": true
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/encode_corpus.py",
+      "ext": ".py",
+      "size_bytes": 1792,
+      "is_text": true,
+      "lines": 51,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/evaluate.py",
+      "ext": ".py",
+      "size_bytes": 3114,
+      "is_text": true,
+      "lines": 64,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/figstyle.py",
+      "ext": ".py",
+      "size_bytes": 1860,
+      "is_text": true,
+      "lines": 42,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/figures.py",
+      "ext": ".py",
+      "size_bytes": 6948,
+      "is_text": true,
+      "lines": 123,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/gold_stats.py",
+      "ext": ".py",
+      "size_bytes": 2509,
+      "is_text": true,
+      "lines": 52,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/make_queries.py",
+      "ext": ".py",
+      "size_bytes": 2486,
+      "is_text": true,
+      "lines": 65,
+      "has_persian": true
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/make_tables.py",
+      "ext": ".py",
+      "size_bytes": 4069,
+      "is_text": true,
+      "lines": 85,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/mine_variants.py",
+      "ext": ".py",
+      "size_bytes": 3966,
+      "is_text": true,
+      "lines": 85,
+      "has_persian": true
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/perturb.py",
+      "ext": ".py",
+      "size_bytes": 3924,
+      "is_text": true,
+      "lines": 121,
+      "has_persian": true
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/prepare_data.py",
+      "ext": ".py",
+      "size_bytes": 3615,
+      "is_text": true,
+      "lines": 82,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/run_dense_all.sh",
+      "ext": ".sh",
+      "size_bytes": 1194,
+      "is_text": true,
+      "lines": 22,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/run_encode_all.sh",
+      "ext": ".sh",
+      "size_bytes": 385,
+      "is_text": true,
+      "lines": 12,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/run_pquad_finish.sh",
+      "ext": ".sh",
+      "size_bytes": 423,
+      "is_text": true,
+      "lines": 12,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/run_retrieval.py",
+      "ext": ".py",
+      "size_bytes": 8895,
+      "is_text": true,
+      "lines": 215,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/run_sparse_all.sh",
+      "ext": ".sh",
+      "size_bytes": 273,
+      "is_text": true,
+      "lines": 6,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/code/stats.py",
+      "ext": ".py",
+      "size_bytes": 5945,
+      "is_text": true,
+      "lines": 134,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/captions.md",
+      "ext": ".md",
+      "size_bytes": 3861,
+      "is_text": true,
+      "lines": 17,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig1_architecture.pdf",
+      "ext": ".pdf",
+      "size_bytes": 33834,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig1_architecture.png",
+      "ext": ".png",
+      "size_bytes": 177445,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig2_perturbation_workflow.pdf",
+      "ext": ".pdf",
+      "size_bytes": 28295,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig2_perturbation_workflow.png",
+      "ext": ".png",
+      "size_bytes": 179883,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig3_perturbation_taxonomy.pdf",
+      "ext": ".pdf",
+      "size_bytes": 39523,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig3_perturbation_taxonomy.png",
+      "ext": ".png",
+      "size_bytes": 301882,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig4_degradation_gold.pdf",
+      "ext": ".pdf",
+      "size_bytes": 20332,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig4_degradation_gold.png",
+      "ext": ".png",
+      "size_bytes": 183967,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig4_degradation_miracl.pdf",
+      "ext": ".pdf",
+      "size_bytes": 22335,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig4_degradation_miracl.png",
+      "ext": ".png",
+      "size_bytes": 153026,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig4_degradation_miracl30k.pdf",
+      "ext": ".pdf",
+      "size_bytes": 23933,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig4_degradation_miracl30k.png",
+      "ext": ".png",
+      "size_bytes": 188895,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig4_degradation_pquad.pdf",
+      "ext": ".pdf",
+      "size_bytes": 22214,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig4_degradation_pquad.png",
+      "ext": ".png",
+      "size_bytes": 164425,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig5_dose_response_miracl.pdf",
+      "ext": ".pdf",
+      "size_bytes": 23983,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig5_dose_response_miracl.png",
+      "ext": ".png",
+      "size_bytes": 278686,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig5_dose_response_miracl30k.pdf",
+      "ext": ".pdf",
+      "size_bytes": 27226,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig5_dose_response_miracl30k.png",
+      "ext": ".png",
+      "size_bytes": 356531,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig5_dose_response_pquad.pdf",
+      "ext": ".pdf",
+      "size_bytes": 20988,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig5_dose_response_pquad.png",
+      "ext": ".png",
+      "size_bytes": 227122,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig6_retention_heatmap_gold.pdf",
+      "ext": ".pdf",
+      "size_bytes": 54899,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig6_retention_heatmap_gold.png",
+      "ext": ".png",
+      "size_bytes": 349477,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig6_retention_heatmap_miracl.pdf",
+      "ext": ".pdf",
+      "size_bytes": 47331,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig6_retention_heatmap_miracl.png",
+      "ext": ".png",
+      "size_bytes": 333380,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig6_retention_heatmap_miracl30k.pdf",
+      "ext": ".pdf",
+      "size_bytes": 57571,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig6_retention_heatmap_miracl30k.png",
+      "ext": ".png",
+      "size_bytes": 440266,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig6_retention_heatmap_pquad.pdf",
+      "ext": ".pdf",
+      "size_bytes": 50106,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig6_retention_heatmap_pquad.png",
+      "ext": ".png",
+      "size_bytes": 377963,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig7_dataset_statistics.pdf",
+      "ext": ".pdf",
+      "size_bytes": 20606,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/figures/fig7_dataset_statistics.png",
+      "ext": ".png",
+      "size_bytes": 178819,
+      "is_text": false,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/README.md",
+      "ext": ".md",
+      "size_bytes": 9110,
+      "is_text": true,
+      "lines": 177,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/requirements.txt",
+      "ext": ".txt",
+      "size_bytes": 265,
+      "is_text": true,
+      "lines": 11,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/attested_variants_stats.json",
+      "ext": ".json",
+      "size_bytes": 939,
+      "is_text": true,
+      "lines": 54,
+      "has_persian": true
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/gold_library_benchmark_hashing.json",
+      "ext": ".json",
+      "size_bytes": 2224,
+      "is_text": true,
+      "lines": 79,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/gold_significance.json",
+      "ext": ".json",
+      "size_bytes": 5279,
+      "is_text": true,
+      "lines": 192,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/gold_stats_ndcg10.csv",
+      "ext": ".csv",
+      "size_bytes": 35753,
+      "is_text": true,
+      "lines": 303,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/gold_summary.csv",
+      "ext": ".csv",
+      "size_bytes": 23278,
+      "is_text": true,
+      "lines": 172,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/miracl30k_stats_ndcg10.csv",
+      "ext": ".csv",
+      "size_bytes": 56179,
+      "is_text": true,
+      "lines": 360,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/miracl30k_stats_recall100.csv",
+      "ext": ".csv",
+      "size_bytes": 51641,
+      "is_text": true,
+      "lines": 360,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/miracl30k_summary.csv",
+      "ext": ".csv",
+      "size_bytes": 42220,
+      "is_text": true,
+      "lines": 292,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/miracl_stats_ndcg10.csv",
+      "ext": ".csv",
+      "size_bytes": 33929,
+      "is_text": true,
+      "lines": 222,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/miracl_summary.csv",
+      "ext": ".csv",
+      "size_bytes": 29820,
+      "is_text": true,
+      "lines": 206,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/pquad_stats_ndcg10.csv",
+      "ext": ".csv",
+      "size_bytes": 46027,
+      "is_text": true,
+      "lines": 291,
+      "has_persian": false
+    },
+    {
+      "path": "experiments/orthographic-robustness/results/pquad_summary.csv",
+      "ext": ".csv",
+      "size_bytes": 29218,
+      "is_text": true,
+      "lines": 201,
+      "has_persian": false
+    },
+    {
+      "path": "LICENSE",
+      "ext": "<no_ext>",
+      "size_bytes": 1094,
+      "is_text": true,
+      "lines": 21,
+      "has_persian": false
+    },
+    {
+      "path": "mkdocs.yml",
+      "ext": ".yml",
+      "size_bytes": 3414,
+      "is_text": true,
+      "lines": 108,
+      "has_persian": true
+    },
+    {
+      "path": "overrides/main.html",
+      "ext": ".html",
+      "size_bytes": 1076,
+      "is_text": true,
+      "lines": 18,
+      "has_persian": false
+    },
+    {
+      "path": "pyproject.toml",
+      "ext": ".toml",
+      "size_bytes": 4110,
+      "is_text": true,
+      "lines": 148,
+      "has_persian": false
+    },
+    {
+      "path": "README.md",
+      "ext": ".md",
+      "size_bytes": 25222,
+      "is_text": true,
+      "lines": 395,
+      "has_persian": true
+    },
+    {
+      "path": "src/persian_rag/__init__.py",
+      "ext": ".py",
+      "size_bytes": 5200,
+      "is_text": true,
+      "lines": 190,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/bm25.py",
+      "ext": ".py",
+      "size_bytes": 4907,
+      "is_text": true,
+      "lines": 132,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/cache.py",
+      "ext": ".py",
+      "size_bytes": 8839,
+      "is_text": true,
+      "lines": 252,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/chat.py",
+      "ext": ".py",
+      "size_bytes": 12746,
+      "is_text": true,
+      "lines": 331,
+      "has_persian": true
+    },
+    {
+      "path": "src/persian_rag/chunk.py",
+      "ext": ".py",
+      "size_bytes": 10662,
+      "is_text": true,
+      "lines": 340,
+      "has_persian": true
+    },
+    {
+      "path": "src/persian_rag/citations.py",
+      "ext": ".py",
+      "size_bytes": 9150,
+      "is_text": true,
+      "lines": 246,
+      "has_persian": true
+    },
+    {
+      "path": "src/persian_rag/cli.py",
+      "ext": ".py",
+      "size_bytes": 25355,
+      "is_text": true,
+      "lines": 664,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/documents.py",
+      "ext": ".py",
+      "size_bytes": 11558,
+      "is_text": true,
+      "lines": 321,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/embeddings.py",
+      "ext": ".py",
+      "size_bytes": 19501,
+      "is_text": true,
+      "lines": 519,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/errors.py",
+      "ext": ".py",
+      "size_bytes": 629,
+      "is_text": true,
+      "lines": 23,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/evaluation.py",
+      "ext": ".py",
+      "size_bytes": 18419,
+      "is_text": true,
+      "lines": 525,
+      "has_persian": true
+    },
+    {
+      "path": "src/persian_rag/incremental.py",
+      "ext": ".py",
+      "size_bytes": 11411,
+      "is_text": true,
+      "lines": 294,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/llm.py",
+      "ext": ".py",
+      "size_bytes": 10062,
+      "is_text": true,
+      "lines": 254,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/loaders.py",
+      "ext": ".py",
+      "size_bytes": 9752,
+      "is_text": true,
+      "lines": 269,
+      "has_persian": true
+    },
+    {
+      "path": "src/persian_rag/normalize.py",
+      "ext": ".py",
+      "size_bytes": 7112,
+      "is_text": true,
+      "lines": 212,
+      "has_persian": true
+    },
+    {
+      "path": "src/persian_rag/persist.py",
+      "ext": ".py",
+      "size_bytes": 10082,
+      "is_text": true,
+      "lines": 254,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/pipeline.py",
+      "ext": ".py",
+      "size_bytes": 12043,
+      "is_text": true,
+      "lines": 336,
+      "has_persian": true
+    },
+    {
+      "path": "src/persian_rag/py.typed",
+      "ext": ".typed",
+      "size_bytes": 0,
+      "is_text": true,
+      "lines": 0,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/remote.py",
+      "ext": ".py",
+      "size_bytes": 6065,
+      "is_text": true,
+      "lines": 181,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/rerank.py",
+      "ext": ".py",
+      "size_bytes": 8826,
+      "is_text": true,
+      "lines": 255,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/retrieval.py",
+      "ext": ".py",
+      "size_bytes": 15385,
+      "is_text": true,
+      "lines": 397,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/rewrite.py",
+      "ext": ".py",
+      "size_bytes": 15927,
+      "is_text": true,
+      "lines": 409,
+      "has_persian": true
+    },
+    {
+      "path": "src/persian_rag/server.py",
+      "ext": ".py",
+      "size_bytes": 8175,
+      "is_text": true,
+      "lines": 246,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/store.py",
+      "ext": ".py",
+      "size_bytes": 10020,
+      "is_text": true,
+      "lines": 296,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/tokenize.py",
+      "ext": ".py",
+      "size_bytes": 6194,
+      "is_text": true,
+      "lines": 192,
+      "has_persian": true
+    },
+    {
+      "path": "src/persian_rag/vectorstores/__init__.py",
+      "ext": ".py",
+      "size_bytes": 1628,
+      "is_text": true,
+      "lines": 48,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/vectorstores/elasticsearch.py",
+      "ext": ".py",
+      "size_bytes": 19281,
+      "is_text": true,
+      "lines": 473,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/vectorstores/pgvector.py",
+      "ext": ".py",
+      "size_bytes": 7145,
+      "is_text": true,
+      "lines": 186,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/vectorstores/qdrant.py",
+      "ext": ".py",
+      "size_bytes": 7428,
+      "is_text": true,
+      "lines": 195,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/version.py",
+      "ext": ".py",
+      "size_bytes": 74,
+      "is_text": true,
+      "lines": 4,
+      "has_persian": false
+    },
+    {
+      "path": "src/persian_rag/web.py",
+      "ext": ".py",
+      "size_bytes": 21560,
+      "is_text": true,
+      "lines": 688,
+      "has_persian": true
+    },
+    {
+      "path": "tests/conftest.py",
+      "ext": ".py",
+      "size_bytes": 936,
+      "is_text": true,
+      "lines": 23,
+      "has_persian": true
+    },
+    {
+      "path": "tests/fake_search.py",
+      "ext": ".py",
+      "size_bytes": 4854,
+      "is_text": true,
+      "lines": 107,
+      "has_persian": false
+    },
+    {
+      "path": "tests/fixtures/.hidden.txt",
+      "ext": ".txt",
+      "size_bytes": 70,
+      "is_text": true,
+      "lines": 1,
+      "has_persian": true
+    },
+    {
+      "path": "tests/fixtures/article.html",
+      "ext": ".html",
+      "size_bytes": 2314,
+      "is_text": true,
+      "lines": 30,
+      "has_persian": true
+    },
+    {
+      "path": "tests/fixtures/messy.txt",
+      "ext": ".txt",
+      "size_bytes": 213,
+      "is_text": true,
+      "lines": 4,
+      "has_persian": true
+    },
+    {
+      "path": "tests/fixtures/nested/note.txt",
+      "ext": ".txt",
+      "size_bytes": 76,
+      "is_text": true,
+      "lines": 1,
+      "has_persian": true
+    },
+    {
+      "path": "tests/fixtures/sample.md",
+      "ext": ".md",
+      "size_bytes": 195,
+      "is_text": true,
+      "lines": 14,
+      "has_persian": true
+    },
+    {
+      "path": "tests/fixtures/sample.txt",
+      "ext": ".txt",
+      "size_bytes": 123,
+      "is_text": true,
+      "lines": 2,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_async.py",
+      "ext": ".py",
+      "size_bytes": 2063,
+      "is_text": true,
+      "lines": 57,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_benchmark.py",
+      "ext": ".py",
+      "size_bytes": 1652,
+      "is_text": true,
+      "lines": 43,
+      "has_persian": false
+    },
+    {
+      "path": "tests/test_cache.py",
+      "ext": ".py",
+      "size_bytes": 5255,
+      "is_text": true,
+      "lines": 149,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_chat.py",
+      "ext": ".py",
+      "size_bytes": 4054,
+      "is_text": true,
+      "lines": 99,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_chunk.py",
+      "ext": ".py",
+      "size_bytes": 3403,
+      "is_text": true,
+      "lines": 79,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_citations.py",
+      "ext": ".py",
+      "size_bytes": 4205,
+      "is_text": true,
+      "lines": 103,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_cli.py",
+      "ext": ".py",
+      "size_bytes": 5325,
+      "is_text": true,
+      "lines": 149,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_cli_v03.py",
+      "ext": ".py",
+      "size_bytes": 6727,
+      "is_text": true,
+      "lines": 171,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_documents.py",
+      "ext": ".py",
+      "size_bytes": 2191,
+      "is_text": true,
+      "lines": 62,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_elasticsearch.py",
+      "ext": ".py",
+      "size_bytes": 6256,
+      "is_text": true,
+      "lines": 148,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_embeddings.py",
+      "ext": ".py",
+      "size_bytes": 4529,
+      "is_text": true,
+      "lines": 125,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_evaluation.py",
+      "ext": ".py",
+      "size_bytes": 6371,
+      "is_text": true,
+      "lines": 155,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_heavy.py",
+      "ext": ".py",
+      "size_bytes": 1446,
+      "is_text": true,
+      "lines": 39,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_incremental.py",
+      "ext": ".py",
+      "size_bytes": 5529,
+      "is_text": true,
+      "lines": 130,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_llm.py",
+      "ext": ".py",
+      "size_bytes": 5584,
+      "is_text": true,
+      "lines": 155,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_loaders.py",
+      "ext": ".py",
+      "size_bytes": 8019,
+      "is_text": true,
+      "lines": 208,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_markdown.py",
+      "ext": ".py",
+      "size_bytes": 2425,
+      "is_text": true,
+      "lines": 81,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_normalize.py",
+      "ext": ".py",
+      "size_bytes": 3170,
+      "is_text": true,
+      "lines": 72,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_pipeline.py",
+      "ext": ".py",
+      "size_bytes": 3002,
+      "is_text": true,
+      "lines": 79,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_prefixes.py",
+      "ext": ".py",
+      "size_bytes": 13955,
+      "is_text": true,
+      "lines": 348,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_rerank.py",
+      "ext": ".py",
+      "size_bytes": 5906,
+      "is_text": true,
+      "lines": 169,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_retrieval.py",
+      "ext": ".py",
+      "size_bytes": 3616,
+      "is_text": true,
+      "lines": 85,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_rewrite.py",
+      "ext": ".py",
+      "size_bytes": 7015,
+      "is_text": true,
+      "lines": 177,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_search_integration.py",
+      "ext": ".py",
+      "size_bytes": 2753,
+      "is_text": true,
+      "lines": 71,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_server.py",
+      "ext": ".py",
+      "size_bytes": 3822,
+      "is_text": true,
+      "lines": 82,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_tokenize.py",
+      "ext": ".py",
+      "size_bytes": 1496,
+      "is_text": true,
+      "lines": 36,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_vectorstores.py",
+      "ext": ".py",
+      "size_bytes": 9875,
+      "is_text": true,
+      "lines": 258,
+      "has_persian": true
+    },
+    {
+      "path": "tests/test_web.py",
+      "ext": ".py",
+      "size_bytes": 5132,
+      "is_text": true,
+      "lines": 133,
+      "has_persian": true
+    }
+  ]
+}

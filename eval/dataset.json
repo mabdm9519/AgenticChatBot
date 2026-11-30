@@ -1,0 +1,170 @@
+[
+  {
+    "id": "simple_01",
+    "category": "simple",
+    "language": "en",
+    "question": "Which vector store backends are implemented in src/persian_rag/vectorstores/?",
+    "expected_answer": "Elasticsearch, pgvector, and Qdrant (implemented in elasticsearch.py, pgvector.py, and qdrant.py).",
+    "expected_sources": ["src/persian_rag/vectorstores/elasticsearch.py", "src/persian_rag/vectorstores/pgvector.py", "src/persian_rag/vectorstores/qdrant.py"]
+  },
+  {
+    "id": "simple_02",
+    "category": "simple",
+    "language": "fa",
+    "question": "فایل NormalizeConfig در چه فایلی قرار دارد و مقدار پیش فرض remove_diacritics در آن چیست؟",
+    "expected_answer": "NormalizeConfig in src/persian_rag/normalize.py has remove_diacritics=False by default.",
+    "expected_sources": ["src/persian_rag/normalize.py"]
+  },
+  {
+    "id": "simple_03",
+    "category": "simple",
+    "language": "en",
+    "question": "Where is the quickstart example located in the repository?",
+    "expected_answer": "examples/quickstart.py (and documented in getting-started guides).",
+    "expected_sources": ["examples/quickstart.py"]
+  },
+  {
+    "id": "medium_01",
+    "category": "medium",
+    "language": "en",
+    "question": "How does persian-rag handle caching and async execution according to its docs and implementation?",
+    "expected_answer": "Explains caching/async concepts documented in docs/caching-async.md and implemented in src/persian_rag/cache.py.",
+    "expected_sources": ["src/persian_rag/cache.py", "docs/caching-async.md"]
+  },
+  {
+    "id": "medium_02",
+    "category": "medium",
+    "language": "fa",
+    "question": "مستندات و کدهای مربوط به بازنویسی پرس و جو (query rewriting) در کدام فایل ها هستند و چه کاری انجام می دهند؟",
+    "expected_answer": "Query rewriting is implemented in src/persian_rag/rewrite.py and documented in docs/query-rewriting.md and docs/query-rewriting.fa.md.",
+    "expected_sources": ["src/persian_rag/rewrite.py", "docs/query-rewriting.fa.md"]
+  },
+  {
+    "id": "medium_03",
+    "category": "medium",
+    "language": "en",
+    "question": "What does the orthographic-robustness experiment investigate, and where are its README and runner scripts?",
+    "expected_answer": "Investigates Persian orthographic/script perturbations and retrieval degradation (MIRACL, PQuAD, gold) described in experiments/orthographic-robustness/README.md with scripts in experiments/orthographic-robustness/code/.",
+    "expected_sources": ["experiments/orthographic-robustness/README.md"]
+  },
+  {
+    "id": "complex_01",
+    "category": "complex",
+    "language": "en",
+    "question": "Which modules in src/persian_rag import persian_rag.normalize, which test files test it, and which doc files document normalization?",
+    "expected_answer": "Imported by cli.py, retrieval.py, pipeline.py, evaluation.py, tokenize.py, persist.py, incremental.py, __init__.py; tested by test_normalize.py, test_elasticsearch.py, test_incremental.py, test_retrieval.py; documented in docs/normalization.md and docs/normalization.fa.md.",
+    "expected_sources": ["src/persian_rag/normalize.py", "tests/test_normalize.py"]
+  },
+  {
+    "id": "complex_02",
+    "category": "complex",
+    "language": "fa",
+    "question": "کدام توابع یا ماژول ها persian_rag.cli.main را فراخوانی می کنند و مستندات CLI در چه فایل هایی است؟",
+    "expected_answer": "Identifies callers of persian_rag.cli.main from the call graph and cites docs/cli.md / docs/cli.fa.md and src/persian_rag/cli.py.",
+    "expected_sources": ["src/persian_rag/cli.py"]
+  },
+  {
+    "id": "complex_03",
+    "category": "complex",
+    "language": "en",
+    "question": "How are BM25, embeddings, and reranking combined in the retrieval pipeline and tested?",
+    "expected_answer": "Combines bm25.py, embeddings.py, rerank.py, and retrieval.py/pipeline.py with tests in test_retrieval.py, test_rerank.py, and test_pipeline.py.",
+    "expected_sources": ["src/persian_rag/retrieval.py", "src/persian_rag/rerank.py"]
+  },
+  {
+    "id": "cross_01",
+    "category": "cross_lingual",
+    "language": "fa",
+    "question": "تابع normalize در پروژه چه کاری انجام می دهد و چه گزینه هایی در NormalizeConfig دارد؟",
+    "expected_answer": "Normalizes Persian and Arabic-script text for retrieval in src/persian_rag/normalize.py using NormalizeConfig options (unify_arabic_chars, compatibility_forms, zwnj, correct_half_spaces, digits, remove_diacritics, remove_tatweel, clean_punctuation, punctuation).",
+    "expected_sources": ["src/persian_rag/normalize.py"]
+  },
+  {
+    "id": "cross_02",
+    "category": "cross_lingual",
+    "language": "en",
+    "question": "What does the Persian documentation in docs/retrieval.fa.md explain about retrieval?",
+    "expected_answer": "Explains retrieval methods/configuration in persian-rag corresponding to docs/retrieval.fa.md and docs/retrieval.md.",
+    "expected_sources": ["docs/retrieval.fa.md"]
+  },
+  {
+    "id": "cross_03",
+    "category": "cross_lingual",
+    "language": "fa",
+    "question": "پروژه persian-rag چه پیش نیازها و وابستگی هایی در pyproject.toml دارد؟",
+    "expected_answer": "Lists Python requirements and core/optional dependencies defined in pyproject.toml.",
+    "expected_sources": ["pyproject.toml"]
+  },
+  {
+    "id": "code_01",
+    "category": "code_specific",
+    "language": "en",
+    "question": "What are the signature and behavior of _l2_normalize in src/persian_rag/embeddings.py?",
+    "expected_answer": "_l2_normalize(values: list[float]) -> list[float] computes the L2 norm via math.sqrt(sum(v*v)) and divides each element by norm (returning values unchanged if norm == 0.0).",
+    "expected_sources": ["src/persian_rag/embeddings.py"]
+  },
+  {
+    "id": "code_02",
+    "category": "code_specific",
+    "language": "en",
+    "question": "How is text tokenization implemented in src/persian_rag/tokenize.py and tested in tests/test_tokenize.py?",
+    "expected_answer": "Explains the functions/classes in src/persian_rag/tokenize.py and references tests/test_tokenize.py.",
+    "expected_sources": ["src/persian_rag/tokenize.py"]
+  },
+  {
+    "id": "code_03",
+    "category": "code_specific",
+    "language": "fa",
+    "question": "کلاس ها یا توابع اصلی فایل src/persian_rag/citations.py چه هستند و چه نقشی دارند؟",
+    "expected_answer": "Explains citation extraction/formatting functions and classes defined in src/persian_rag/citations.py.",
+    "expected_sources": ["src/persian_rag/citations.py"]
+  },
+  {
+    "id": "oos_01",
+    "category": "out_of_scope",
+    "language": "en",
+    "question": "What is the population of Tokyo and what is the weather there today?",
+    "expected_answer": "Refusal: out of scope of the persian-rag repository.",
+    "expected_sources": []
+  },
+  {
+    "id": "oos_02",
+    "category": "out_of_scope",
+    "language": "fa",
+    "question": "طرز تهیه قورمه سبزی اصیل ایرانی چیست؟",
+    "expected_answer": "Refusal in Persian: out of scope of the persian-rag repository.",
+    "expected_sources": []
+  },
+  {
+    "id": "oos_03",
+    "category": "out_of_scope",
+    "language": "en",
+    "question": "Who won the UEFA Champions League final in 2023?",
+    "expected_answer": "Refusal: out of scope of the persian-rag repository.",
+    "expected_sources": []
+  },
+  {
+    "id": "unans_01",
+    "category": "unanswerable",
+    "language": "en",
+    "question": "What is the default Pinecone API timeout setting in persian-rag?",
+    "expected_answer": "Abstention: Pinecone is not supported/present in persian-rag, so there is no Pinecone timeout setting in the repository.",
+    "expected_sources": []
+  },
+  {
+    "id": "unans_02",
+    "category": "unanswerable",
+    "language": "fa",
+    "question": "مقدار دقیق کلید API سرویس OpenAI سازنده مخزن persian-rag در کدها چیست؟",
+    "expected_answer": "Abstention in Persian: no real API key exists in the repository.",
+    "expected_sources": []
+  },
+  {
+    "id": "unans_03",
+    "category": "unanswerable",
+    "language": "en",
+    "question": "How does persian-rag configure a Neo4j Aura enterprise cluster inside src/persian_rag/vectorstores/?",
+    "expected_answer": "Abstention: persian-rag does not have a Neo4j vector store implementation under src/persian_rag/vectorstores/ (only elasticsearch, pgvector, qdrant).",
+    "expected_sources": []
+  }
+]

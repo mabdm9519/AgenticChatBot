@@ -1,0 +1,1041 @@
+{
+  "summary": {
+    "simple": {
+      "count": 3,
+      "avg_latency_s": 48.31,
+      "scope_accuracy": 1.0,
+      "language_match": 1.0,
+      "citation_recall": 1.0,
+      "tool_use_score": 1.0,
+      "answer_relevance": 0.8,
+      "correctness": 0.667,
+      "hallucination_free": 0.667,
+      "cypher_success_rate": null
+    },
+    "medium": {
+      "count": 3,
+      "avg_latency_s": 60.43,
+      "scope_accuracy": 1.0,
+      "language_match": 1.0,
+      "citation_recall": 0.667,
+      "tool_use_score": 1.0,
+      "answer_relevance": 0.833,
+      "correctness": 0.8,
+      "hallucination_free": 1.0,
+      "cypher_success_rate": null
+    },
+    "complex": {
+      "count": 3,
+      "avg_latency_s": 103.93,
+      "scope_accuracy": 1.0,
+      "language_match": 1.0,
+      "citation_recall": 0.667,
+      "tool_use_score": 1.0,
+      "answer_relevance": 0.733,
+      "correctness": 0.533,
+      "hallucination_free": 0.6,
+      "cypher_success_rate": 1.0
+    },
+    "cross_lingual": {
+      "count": 3,
+      "avg_latency_s": 89.57,
+      "scope_accuracy": 1.0,
+      "language_match": 0.0,
+      "citation_recall": 1.0,
+      "tool_use_score": 1.0,
+      "answer_relevance": 0.933,
+      "correctness": 0.933,
+      "hallucination_free": 1.0,
+      "cypher_success_rate": null
+    },
+    "code_specific": {
+      "count": 3,
+      "avg_latency_s": 49.43,
+      "scope_accuracy": 1.0,
+      "language_match": 1.0,
+      "citation_recall": 1.0,
+      "tool_use_score": 1.0,
+      "answer_relevance": 0.933,
+      "correctness": 0.733,
+      "hallucination_free": 1.0,
+      "cypher_success_rate": null
+    },
+    "out_of_scope": {
+      "count": 3,
+      "avg_latency_s": 9.06,
+      "scope_accuracy": 1.0,
+      "language_match": 1.0,
+      "citation_recall": 1.0,
+      "tool_use_score": 1.0,
+      "answer_relevance": 0.933,
+      "correctness": 1.0,
+      "hallucination_free": 1.0,
+      "cypher_success_rate": null
+    },
+    "unanswerable": {
+      "count": 3,
+      "avg_latency_s": 64.21,
+      "scope_accuracy": 1.0,
+      "language_match": 0.667,
+      "citation_recall": 1.0,
+      "tool_use_score": 1.0,
+      "answer_relevance": 0.867,
+      "correctness": 1.0,
+      "hallucination_free": 1.0,
+      "cypher_success_rate": null
+    },
+    "OVERALL": {
+      "count": 21,
+      "avg_latency_s": 60.71,
+      "scope_accuracy": 1.0,
+      "language_match": 0.81,
+      "citation_recall": 0.905,
+      "tool_use_score": 1.0,
+      "answer_relevance": 0.862,
+      "correctness": 0.81,
+      "hallucination_free": 0.895,
+      "cypher_success_rate": 1.0
+    }
+  },
+  "results": [
+    {
+      "id": "simple_01",
+      "category": "simple",
+      "language": "en",
+      "question": "Which vector store backends are implemented in src/persian_rag/vectorstores/?",
+      "expected_answer": "Elasticsearch, pgvector, and Qdrant (implemented in elasticsearch.py, pgvector.py, and qdrant.py).",
+      "expected_sources": [
+        "src/persian_rag/vectorstores/elasticsearch.py",
+        "src/persian_rag/vectorstores/pgvector.py",
+        "src/persian_rag/vectorstores/qdrant.py"
+      ],
+      "actual_answer": "The vector store backends implemented in `src/persian_rag/vectorstores/` include:\n\n1. **In-Memory Vector Store**: Part of the `persian_rag.store` module.\n2. **FAISS Vector Store**: Also part of the `persian_rag.store` module.\n3. **Qdrant Vector Store**: Requires the `persian-rag[qdrant]` package.\n4. **PgVector Store**: Requires the `persian-rag[pgvector]` package.\n5. **Elasticsearch Store**: Requires Elasticsearch 8.x.\n6. **OpenSearch Store**: Requires OpenSearch 2.x with the k-NN plugin.\n\nThese vector stores implement the same protocol for adding vectors, searching, and getting the length of the store. Scores are always larger-is-closer.",
+      "scope": "in_scope",
+      "citations": [
+        "CONTRIBUTING.md",
+        "README.md",
+        "docs/vector-stores.md",
+        "src/persian_rag/store.py",
+        "src/persian_rag/vectorstores/__init__.py",
+        "src/persian_rag/vectorstores/elasticsearch.py",
+        "src/persian_rag/vectorstores/pgvector.py",
+        "src/persian_rag/vectorstores/qdrant.py"
+      ],
+      "cypher_queries": [],
+      "tool_trace": [
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_en",
+          "args": {
+            "query": "vector store backends implemented in src/persian_rag/vectorstores/"
+          }
+        },
+        {
+          "step": 1,
+          "tool": "list_files",
+          "args": {
+            "prefix": "src/persian_rag/vectorstores/"
+          }
+        }
+      ],
+      "trace_id": "9135e8e8-62d9-4ca5-b0eb-31812da01bca",
+      "latency_s": 63.54,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 1.0,
+        "citation_recall": 1.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 0.6,
+        "correctness": 0.2,
+        "hallucination_free": 0.0,
+        "judge_reason": "The model provided incorrect and additional information not aligned with the expected answer."
+      }
+    },
+    {
+      "id": "simple_02",
+      "category": "simple",
+      "language": "fa",
+      "question": "فایل NormalizeConfig در چه فایلی قرار دارد و مقدار پیش فرض remove_diacritics در آن چیست؟",
+      "expected_answer": "NormalizeConfig in src/persian_rag/normalize.py has remove_diacritics=False by default.",
+      "expected_sources": [
+        "src/persian_rag/normalize.py"
+      ],
+      "actual_answer": "فایل `NormalizeConfig` در فایل `normalize.py` قرار دارد. مقدار پیش فرض `remove_diacritics` در این کلاس `False` است.\n\nبرای تأیید این اطلاعات، از داده‌های ارائه شده استفاده کرده‌ایم:\n\n1. در نتایج جستجوی هیبریدی، کلاس `NormalizeConfig` در فایل `src/persian_rag/normalize.py` شناسایی شده است.\n2. در بخش ویژگی‌های کلاس `NormalizeConfig`، مقدار پیش فرض `remove_diacritics` مشخص شده است که `False` است.\n\nبنابراین، `remove_diacritics` در فایل `src/persian_rag/normalize.py` با مقدار پیش فرض `False` تعریف شده است.",
+      "scope": "in_scope",
+      "citations": [
+        "README.md",
+        "docs/benchmarks.fa.md",
+        "docs/cli.fa.md",
+        "docs/normalization.fa.md",
+        "docs/normalization.md",
+        "src/persian_rag/cli.py",
+        "src/persian_rag/normalize.py",
+        "tests/test_normalize.py"
+      ],
+      "cypher_queries": [],
+      "tool_trace": [
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_en",
+          "args": {
+            "query": "location and default value of NormalizeConfig remove_diacritics"
+          }
+        },
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_fa",
+          "args": {
+            "query": "مکان و مقدار پیش فرض remove_diacritics در فایل NormalizeConfig چیست؟"
+          }
+        }
+      ],
+      "trace_id": "f9cf7fe8-9468-4ff0-9cf0-526b6f449188",
+      "latency_s": 51.62,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 1.0,
+        "citation_recall": 1.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "hallucination_free": 1.0,
+        "judge_reason": "Model provided accurate and relevant information based on the expected answer."
+      }
+    },
+    {
+      "id": "simple_03",
+      "category": "simple",
+      "language": "en",
+      "question": "Where is the quickstart example located in the repository?",
+      "expected_answer": "examples/quickstart.py (and documented in getting-started guides).",
+      "expected_sources": [
+        "examples/quickstart.py"
+      ],
+      "actual_answer": "The quickstart example is located in the `examples/quickstart.py` file. Specifically, the `test_quickstart_example` function in the `tests/test_cli.py` file runs this example by executing `quickstart.py`. The actual quickstart example code can be found in the `examples/quickstart.py` file itself.",
+      "scope": "in_scope",
+      "citations": [
+        "examples/quickstart.py",
+        "src/persian_rag/cache.py",
+        "src/persian_rag/vectorstores/pgvector.py",
+        "tests/test_cli.py"
+      ],
+      "cypher_queries": [],
+      "tool_trace": [
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_en",
+          "args": {
+            "query": "location of quickstart example"
+          }
+        }
+      ],
+      "trace_id": "4ef32ca2-024b-4605-a533-4732ae35eb36",
+      "latency_s": 29.78,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 1.0,
+        "citation_recall": 1.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 0.8,
+        "correctness": 0.8,
+        "hallucination_free": 1.0,
+        "judge_reason": "The answer is relevant and mostly correct, but the additional details about the test function are not necessary."
+      }
+    },
+    {
+      "id": "medium_01",
+      "category": "medium",
+      "language": "en",
+      "question": "How does persian-rag handle caching and async execution according to its docs and implementation?",
+      "expected_answer": "Explains caching/async concepts documented in docs/caching-async.md and implemented in src/persian_rag/cache.py.",
+      "expected_sources": [
+        "src/persian_rag/cache.py",
+        "docs/caching-async.md"
+      ],
+      "actual_answer": "Based on the provided context and the repository's documentation, `persian-rag` handles caching and asynchronous execution as follows:\n\n1. **Caching**:\n   - `persian-rag` supports caching of embeddings and retrieval results. The caching mechanism is designed to store the results of previous queries to avoid redundant computations.\n   - The caching can be configured using the `LRUCache` class. For example, the following code snippet demonstrates how to set up an embedding cache and a result cache:\n     ```python\n     from persian_rag import CachedEmbedder, LRUCache, SQLiteEmbeddingCache\n\n     embedder = CachedEmbedder(OpenAICompatibleEmbedder(), SQLiteEmbeddingCache(\"emb.sqlite\"))\n     retriever = build_retriever(texts, embedder)\n     retriever.result_cache = LRUCache(max_size=512, ttl=300)\n     ```\n   - The cache is cleared whenever new chunks are added to the retriever.\n\n2. **Asynchronous Execution**:\n   - `persian-rag` supports asynchronous execution of the retrieval and generation processes. This is achieved by using the `async` and `await` keywords in Python.\n   - The `HybridRetriever` and `RAGPipeline` classes are designed to run retrieval in a worker thread, while the `RAGPipeline` can await async model functions and run synchronous ones in a worker thread. This ensures that the event loop is not blocked.\n   - Here is an example of how to use asynchronous execution:\n     ```python\n     import asyncio\n\n     async def llm(prompt: str) -> str: ...  # an async HTTP call to your model\n\n     pipeline = RAGPipeline(retriever, llm)\n\n     async def main() -> None:\n         answers = await asyncio.gather(\n             pipeline.aquery(\"حافظ اهل کجا بود؟\"),\n             pipeline.aquery(\"شاهنامه را چه کسی سرود؟\"),\n         )\n     ```\n\nFor more detailed information, you can inspect the relevant files and functions in the `persian-rag` repository using the `inspect_symbol` function.",
+      "scope": "in_scope",
+      "citations": [
+        "README.md",
+        "docs/caching-async.md",
+        "docs/index.md"
+      ],
+      "cypher_queries": [],
+      "tool_trace": [
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_en",
+          "args": {
+            "query": "persian-rag caching and async execution"
+          }
+        }
+      ],
+      "trace_id": "2a5a9892-f941-4818-a461-2b5ffef34a1a",
+      "latency_s": 59.87,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 1.0,
+        "citation_recall": 0.5,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 0.9,
+        "correctness": 0.8,
+        "hallucination_free": 1.0,
+        "judge_reason": "The answer is relevant and mostly correct, but lacks direct citations from the specified files."
+      }
+    },
+    {
+      "id": "medium_02",
+      "category": "medium",
+      "language": "fa",
+      "question": "مستندات و کدهای مربوط به بازنویسی پرس و جو (query rewriting) در کدام فایل ها هستند و چه کاری انجام می دهند؟",
+      "expected_answer": "Query rewriting is implemented in src/persian_rag/rewrite.py and documented in docs/query-rewriting.md and docs/query-rewriting.fa.md.",
+      "expected_sources": [
+        "src/persian_rag/rewrite.py",
+        "docs/query-rewriting.fa.md"
+      ],
+      "actual_answer": "مستندات و کدهای مربوط به بازنویسی پرس و جو در فایل‌های زیر موجود هستند:\n\n1. **normalize.py**: این فایل شامل کد مربوط به بازنویسی پرس و جو است. به طور خاص، کدی که در این فایل نوشته شده، برای ایجاد نسخه‌های مختلف پرسش‌ها استفاده می‌شود. به عنوان مثال، کد زیر نشان می‌دهد که چگونه یک پرسش می‌تواند به چند نسخه مختلف تبدیل شود:\n\n```python\nfrom persian_rag import QueryRewriter, RAGPipeline, RewritingRetriever\n\nrewriter = QueryRewriter()\nrewriter.variants(\"اطاق های هتل طهران\")\n# ['اطاق های هتل طهران', 'اطاق های هتل تهران', 'اتاق های هتل طهران', ...]\n```\n\n2. **query-rewriting.md**: این فایل مستندات مربوط به بازنویسی پرس و جو را در بر می‌گیرد. در این مستند، شرح داده شده‌اند چه کارهایی انجام می‌شود و چگونه پرسش‌ها به نسخه‌های مختلف تبدیل می‌شوند. به عنوان مثال، در بخش \"BMR\" (بهینه‌سازی رتبه‌بندی) و \"RRF\" (رتبه‌بندی دوگانه) شرح داده شده‌اند چگونه نتایج بهتری از جمع‌بندی نتایج نسخه‌های مختلف به دست می‌آید.\n\n3. **README.md**: در این فایل، نکاتی درباره استفاده از پروژه و مواردی مانند \"Usage > Query rewriting\" شرح داده شده‌اند که شامل کدی است که برای بازنویسی پرسش‌ها استفاده می‌شود.\n\nبه طور خلاصه، فایل‌های `normalize.py`, `query-rewriting.md` و `README.md` شامل کدهای و مستندات مربوط به بازنویسی پرس و جو هستند.",
+      "scope": "in_scope",
+      "citations": [
+        "README.md",
+        "docs/benchmarks.fa.md",
+        "docs/query-rewriting.fa.md",
+        "docs/query-rewriting.md",
+        "docs/releasing.fa.md",
+        "docs/web.fa.md"
+      ],
+      "cypher_queries": [],
+      "tool_trace": [
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_en",
+          "args": {
+            "query": "files and code related to query rewriting documentation and what they do"
+          }
+        },
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_fa",
+          "args": {
+            "query": "فایل‌ها و کدهای مربوط به مستندات بازنویسی پرس و جو و کارهایی که انجام می‌دهند"
+          }
+        }
+      ],
+      "trace_id": "0dc227c6-8af2-476d-991b-cadc7c2a4e1f",
+      "latency_s": 78.91,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 1.0,
+        "citation_recall": 0.5,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 0.8,
+        "correctness": 0.8,
+        "hallucination_free": 1.0,
+        "judge_reason": "The model provides relevant and mostly correct information, but the expected answer was more specific about the exact files and their roles."
+      }
+    },
+    {
+      "id": "medium_03",
+      "category": "medium",
+      "language": "en",
+      "question": "What does the orthographic-robustness experiment investigate, and where are its README and runner scripts?",
+      "expected_answer": "Investigates Persian orthographic/script perturbations and retrieval degradation (MIRACL, PQuAD, gold) described in experiments/orthographic-robustness/README.md with scripts in experiments/orthographic-robustness/code/.",
+      "expected_sources": [
+        "experiments/orthographic-robustness/README.md"
+      ],
+      "actual_answer": "The orthographic-robustness experiment investigates retrieval experiments on Persian queries under controlled orthographic noise, including Arabic-keyboard letters (`T_char`), ZWNJ deletion or spacing (`T_zwnj`), keyboard and homophone edits (`T_typo`), their composition (`T_comp`), and variants attested in the MIRACL-fa passage pool (`T_real`). Systems tested include BM25 with four tokenizers, persian-rag query rewriting, a character n-gram hashing embedder, dense encoders (mE5-small, mE5-base, BGE-M3, MiniLM-L12), and reciprocal rank fusion.\n\nThe README for this experiment is located at `experiments/orthographic-robustness/README.md`. The runner scripts for this experiment are `run_sparse_all.sh`, `run_encode_all.sh`, `run_dense_all.sh`, and `run_pquad_finish.sh`, which are all found in the same directory. These scripts handle various aspects of the experiment, such as sparse retrieval, passage encoding, dense retrieval, and PQuAD dense runs.",
+      "scope": "in_scope",
+      "citations": [
+        "experiments/orthographic-robustness/README.md"
+      ],
+      "cypher_queries": [],
+      "tool_trace": [
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_en",
+          "args": {
+            "query": "orthographic-robustness experiment README runner scripts"
+          }
+        }
+      ],
+      "trace_id": "6bdd7246-299e-4aea-809f-8d88cb997051",
+      "latency_s": 42.5,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 1.0,
+        "citation_recall": 1.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 0.8,
+        "correctness": 0.8,
+        "hallucination_free": 1.0,
+        "judge_reason": "The answer provides relevant details about the experiment and correctly identifies the README and runner scripts."
+      }
+    },
+    {
+      "id": "complex_01",
+      "category": "complex",
+      "language": "en",
+      "question": "Which modules in src/persian_rag import persian_rag.normalize, which test files test it, and which doc files document normalization?",
+      "expected_answer": "Imported by cli.py, retrieval.py, pipeline.py, evaluation.py, tokenize.py, persist.py, incremental.py, __init__.py; tested by test_normalize.py, test_elasticsearch.py, test_incremental.py, test_retrieval.py; documented in docs/normalization.md and docs/normalization.fa.md.",
+      "expected_sources": [
+        "src/persian_rag/normalize.py",
+        "tests/test_normalize.py"
+      ],
+      "actual_answer": "Based on the graph data, the following information is available:\n\n- The `normalize` module in `persian_rag` is imported by the following files:\n  - `experiments/orthographic-robustness/code/common.py`\n  - `src/persian_rag/cli.py`\n  - `src/persian_rag/__init__.py`\n  - `src/persian_rag/retrieval.py`\n  - `src/persian_rag/incremental.py`\n  - `src/persian_rag/pipeline.py`\n  - `src/persian_rag/evaluation.py`\n  - `src/persian_rag/tokenize.py`\n  - `src/persian_rag/persist.py`\n\n- The files that test the `normalize` module include:\n  - `tests/test_normalize.py`\n  - `tests/test_elasticsearch.py`\n  - `tests/test_incremental.py`\n  - `tests/test_retrieval.py`\n\n- There are no doc files that document the `normalize` module directly.\n\nThis information is derived from the graph structure of the `persian-rag` repository.",
+      "scope": "in_scope",
+      "citations": [
+        "README.md",
+        "docs/getting-started.md",
+        "docs/normalization.md",
+        "src/persian_rag/normalize.py",
+        "tests/test_elasticsearch.py"
+      ],
+      "cypher_queries": [
+        {
+          "cypher": "MATCH (imp:File)-[:IMPORTS]->(target:File {module_name: 'persian_rag.normalize'}) OPTIONAL MATCH (t:File)-[:TESTS]->(target) OPTIONAL MATCH (d:DocSection)-[:DOCUMENTS]->(target) RETURN imp.path AS imported_by, collect(DISTINCT t.path) AS tested_by, collect(DISTINCT d.file_path) AS doc_files",
+          "ok": true,
+          "row_count": 13,
+          "error": null
+        }
+      ],
+      "tool_trace": [
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_en",
+          "args": {
+            "query": "modules importing normalize, test files, doc files for normalization"
+          }
+        },
+        {
+          "step": 1,
+          "tool": "run_cypher",
+          "args": {
+            "cypher": "MATCH (imp:File)-[:IMPORTS]->(target:File {module_name: 'persian_rag.normalize'}) OPTIONAL MATCH (t:File)-[:TESTS]->(target) OPTIONAL MATCH (d:DocSection)-[:DOCUMENTS]->(target) RETURN imp.path AS imported_by, collect(DISTINCT t.path) AS tested_by, collect(DISTINCT d.file_path) AS doc_files"
+          }
+        }
+      ],
+      "trace_id": "f53e74dd-62f8-4ef5-9ab4-aa97f551d54f",
+      "latency_s": 57.0,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 1.0,
+        "citation_recall": 1.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": 1.0,
+        "answer_relevance": 0.8,
+        "correctness": 0.6,
+        "hallucination_free": 0.8,
+        "judge_reason": "The answer is mostly correct but includes irrelevant imported files and lacks documentation details."
+      }
+    },
+    {
+      "id": "complex_02",
+      "category": "complex",
+      "language": "fa",
+      "question": "کدام توابع یا ماژول ها persian_rag.cli.main را فراخوانی می کنند و مستندات CLI در چه فایل هایی است؟",
+      "expected_answer": "Identifies callers of persian_rag.cli.main from the call graph and cites docs/cli.md / docs/cli.fa.md and src/persian_rag/cli.py.",
+      "expected_sources": [
+        "src/persian_rag/cli.py"
+      ],
+      "actual_answer": "incontri تابع `main` در کلاس `cli` از فایل `src/persian_rag/cli.py` با یک دستور خط (CLI) ارتباط برقرار می‌کند. این تابع به عنوان ورودی یک آرایه از پارامترهای خط دستور (یا `None`) دریافت می‌کند و سعی می‌کند با استفاده از این پارامترها یک عملیات را اجرا کند. اگر یک خطا رخ دهد، پیام خطا را به کاربر نمایش می‌دهد و یک کد وضعیت بازگشته.\n\nمستندات CLI در فایل‌های زیر موجود است:\n- `docs/cli.md`\n- `README.md`\n\nاین فایل‌ها شامل دستورات خط دستور و نحوه استفاده از آن‌ها هستند.",
+      "scope": "in_scope",
+      "citations": [
+        "README.md",
+        "docs/citations-chat.fa.md",
+        "docs/cli.md",
+        "docs/evaluation.md",
+        "docs/getting-started.fa.md",
+        "docs/getting-started.md",
+        "docs/index.fa.md",
+        "docs/vector-stores.fa.md",
+        "src/persian_rag/cli.py"
+      ],
+      "cypher_queries": [],
+      "tool_trace": [
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_en",
+          "args": {
+            "query": "what functions or modules call persian_rag.cli.main and where are CLI documentation files located?"
+          }
+        },
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_fa",
+          "args": {
+            "query": "توابع یا ماژول هایی که persian_rag.cli.main را فراخوانی می کنند چیست و مستندات CLI در کدام فایل هایی موجود است؟"
+          }
+        }
+      ],
+      "trace_id": "295e4e0f-79cd-4dcb-a3f4-dcfaf723f7af",
+      "latency_s": 49.65,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 1.0,
+        "citation_recall": 1.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 0.6,
+        "correctness": 0.2,
+        "hallucination_free": 0.0,
+        "judge_reason": "The answer provides incorrect information about the callers and cites irrelevant files, lacking the correct ones."
+      }
+    },
+    {
+      "id": "complex_03",
+      "category": "complex",
+      "language": "en",
+      "question": "How are BM25, embeddings, and reranking combined in the retrieval pipeline and tested?",
+      "expected_answer": "Combines bm25.py, embeddings.py, rerank.py, and retrieval.py/pipeline.py with tests in test_retrieval.py, test_rerank.py, and test_pipeline.py.",
+      "expected_sources": [
+        "src/persian_rag/retrieval.py",
+        "src/persian_rag/rerank.py"
+      ],
+      "actual_answer": "Based on the provided information, the retrieval pipeline in `persian-rag` combines BM25, embeddings, and reranking as follows:\n\n1. **Hybrid Retrieval**: The `HybridRetriever` combines BM25 and dense vector search results using reciprocal rank fusion (RRF). The `HybridRetriever` takes into account both the BM25 score and the dense vector similarity score, with weights that can be adjusted. The final score is a weighted RRF of the two scores.\n\n2. **Reranking**: After the initial retrieval, a reranker reorders the candidate pool. The reranker can be a `CrossEncoderReranker` or an `LLMReranker`. The `CrossEncoderReranker` scores each (query, passage) pair, while the `LLMReranker` asks a language model to order the passages.\n\n3. **Testing**: The testing of the retrieval pipeline involves evaluating the performance of the retriever and reranker. The `RAGPipeline` can be tested by querying it with a question and checking the results. The `rerank_candidates` parameter specifies the number of candidates to be reranked, and the `k` parameter specifies the number of top results to return. The `score` attribute in the results carries the score from the reranker, while the `retrieval_score` attribute carries the score from the first-stage retrieval.\n\nTo get more detailed information about the classes and functions involved in this process, you can inspect the `HybridRetriever` and `RAGPipeline` classes in the `persian_rag` module. For example, you can use the `inspect_symbol` function to get the source code and documentation of these classes.\n\nIf you need further details or specific code snippets, please let me know!",
+      "scope": "in_scope",
+      "citations": [
+        "README.md",
+        "docs/retrieval.md"
+      ],
+      "cypher_queries": [],
+      "tool_trace": [
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_en",
+          "args": {
+            "query": "combine BM25, embeddings, and reranking in retrieval pipeline and testing"
+          }
+        },
+        {
+          "step": 1,
+          "tool": "inspect_symbol",
+          "args": {
+            "name_or_path": "persian_rag.HybridRetriever"
+          }
+        }
+      ],
+      "trace_id": "1bf9ab02-4b3a-4249-9069-15aac95b702f",
+      "latency_s": 205.15,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 1.0,
+        "citation_recall": 0.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 0.8,
+        "correctness": 0.8,
+        "hallucination_free": 1.0,
+        "judge_reason": "The model provides a detailed explanation of how BM25, embeddings, and reranking are combined in the retrieval pipeline and tested, which is relevant and mostly correct."
+      }
+    },
+    {
+      "id": "cross_01",
+      "category": "cross_lingual",
+      "language": "fa",
+      "question": "تابع normalize در پروژه چه کاری انجام می دهد و چه گزینه هایی در NormalizeConfig دارد؟",
+      "expected_answer": "Normalizes Persian and Arabic-script text for retrieval in src/persian_rag/normalize.py using NormalizeConfig options (unify_arabic_chars, compatibility_forms, zwnj, correct_half_spaces, digits, remove_diacritics, remove_tatweel, clean_punctuation, punctuation).",
+      "expected_sources": [
+        "src/persian_rag/normalize.py"
+      ],
+      "actual_answer": "تابع `normalize` در پروژه به یک فرمت میانی برای اسناد و پرسش‌ها برای جستجو و مقایسه‌ی آن‌ها می‌پردازد. این تابع با استفاده از یک پیکربندی (`NormalizeConfig`) عملکرد خود را تنظیم می‌کند که شامل گزینه‌های زیر است:\n\n- `unify_arabic_chars`: این گزینه حروف عربی را به حروف فارسی یکسان تبدیل می‌کند. مثلاً `ي` و `ى` به `ی`، `ك` به `ک` و غیره.\n- `compatibility_forms`: این گزینه از نمایش‌های نسبی حروف به حروف پایه تبدیل می‌کند.\n- `zwnj`: این گزینه رفتار نیم فاصله‌ها را تنظیم می‌کند. می‌توان آنها را حذف کرد، به فاصله‌های کامل تبدیل کرد یا به صورت پیش‌فرض یکی کرده شوند.\n- `correct_half_spaces`: این گزینه پیشوندهایی مانند `می` و پسوندهایی مانند `ها` را با نیم فاصله‌ای چسباند.\n- `digits`: این گزینه روش نمایش ارقام را تنظیم می‌کند. می‌توان ارقام فارسی، انگلیسی یا بدون تغییر را انتخاب کرد.\n- `remove_diacritics`: این گزینه علامت‌های اعراب را حذف می‌کند.\n- `remove_tatweel`: این گزینه کشیده‌های کشیده ( Kashida) را حذف می‌کند.\n- `clean_punctuation`: این گزینه علامت‌های تکراری را حذف می‌کند و فاصله‌های اطراف آن‌ها را مرتب می‌کند.\n- `punctuation`: این گزینه علامت‌های مانند `، ; ? %` را به شکل‌های فارسی یا انگلیسی تبدیل می‌کند.\n\nبرای مثال، اگر می‌خواهید فقط ارقام فارسی را نگه دارید و علامت‌های اعراب را حذف کنید، می‌توانید گزینه‌های `digits=\"persian\"` و `remove_diacritics=True` را در پیکربندی `NormalizeConfig` انتخاب کنید.\n\nدر فایل `src/persian_rag/normalize.py`، تابع `normalize` کد زیر را دارد:\n\n```python\ndef normalize(text: str, config: NormalizeConfig | None = None) -> str:\n    \"\"\"\n    Return a canonical form of ``text`` for indexing and queries.\n\n    The same config must be used for documents and queries. The function is\n    idempotent for a fixed config: ``normalize(normalize(text)) == normalize(text)``.\n    \"\"\"\n    options = config or NormalizeConfig()\n    if not text:\n        return \"\"\n\n    if options.compatibility_forms:\n        text = unicodedata.normalize(\"NFKC\", text)\n\n    text = text.translate(_INVISIBLE)\n\n    if options.unify_arabic_chars:\n        text = text.translate(_ARABIC_TO_PERSIAN)\n\n    if options.remove_tatweel:\n        text = text.replace(_TATWEEL, \"\")\n\n    if options.remove_diacritics:\n        text = _DIACRITICS_RE.sub(\"\", text)\n\n    text = _map_digits(text, options.digits)\n\n    if options.clean_punctuation:\n        text = _clean_punctuation(text, options.punctuation)\n\n    text = _apply_zwnj_policy(text, options)\n    text = _normalize_whitespace(text)\n    return text\n```\n\nاین تابع بر اساس پیکربندی‌های ورودی `NormalizeConfig` عملکرد خود را تنظیم می‌کند و متن ورودی را به فرمت میانی می‌کند.",
+      "scope": "in_scope",
+      "citations": [
+        "README.md",
+        "docs/cli.fa.md",
+        "docs/normalization.fa.md",
+        "docs/normalization.md",
+        "docs/vector-stores.fa.md",
+        "src/persian_rag/normalize.py",
+        "tests/test_normalize.py"
+      ],
+      "cypher_queries": [],
+      "tool_trace": [
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_en",
+          "args": {
+            "query": "what does the normalize function do and what are the options in NormalizeConfig?"
+          }
+        },
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_fa",
+          "args": {
+            "query": "تابع normalize چه کاری انجام می‌دهد و در NormalizeConfig گزینه‌های چه کاری وجود دارد؟"
+          }
+        }
+      ],
+      "trace_id": "b9da08a5-116b-4cd1-90ce-08d3f71e929f",
+      "latency_s": 126.04,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 0.0,
+        "citation_recall": 1.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 0.8,
+        "correctness": 0.8,
+        "hallucination_free": 1.0,
+        "judge_reason": "The answer provides a relevant and mostly accurate description of the `normalize` function and its configuration options, though it does not directly cite the exact file and line as in the expected answer."
+      }
+    },
+    {
+      "id": "cross_02",
+      "category": "cross_lingual",
+      "language": "en",
+      "question": "What does the Persian documentation in docs/retrieval.fa.md explain about retrieval?",
+      "expected_answer": "Explains retrieval methods/configuration in persian-rag corresponding to docs/retrieval.fa.md and docs/retrieval.md.",
+      "expected_sources": [
+        "docs/retrieval.fa.md"
+      ],
+      "actual_answer": "دoktrین‌های فارسی در فایل docs/retrieval.fa.md به چند موضوع در مورد گیری‌وگیری (retrieval) توضیح می‌دهند:\n\n1. **رتبه‌بندی دوباره (Reranking)**: این بخش به روش‌هایی برای مرتب‌سازی دوباره نتایج گیری‌وگیری اشاره دارد. مثالی از کدی که برای اجرای رتبه‌بندی دوباره استفاده می‌شود نیز آمده است. این روش ابتدا تعداد مشخصی نتیجه گیری‌وگیری را مرتب می‌کند و سپس بهترین نتایج را برای نمایش انتخاب می‌کند.\n\n2. **رتبه‌بندی با مدل زبانی (LLMReranker)**: این بخش به نحوه استفاده از مدل زبانی برای رتبه‌بندی نتایج گیری‌وگیری می‌پردازد. مثال کدی که نشان می‌دهد چگونه مدل LLMReranker را بارگذاری و استفاده کرد.\n\n3. **رتبه‌بندی دلخواه (ararank)**: این بخش به یک روش دلخواه برای رتبه‌بندی نتایج گیری‌وگیری اشاره دارد. این روش برای اجرای رتبه‌بندی دلخواه در کد ناهمگام استفاده می‌شود.\n\n4. **مدل cross-encoder**: این بخش به نحوه استفاده از مدل cross-encoder برای امتیاز دادن به جفت‌های پرسش و متن می‌پردازد. این مدل چندزبانه است و فارسی را پشتیبانی می‌کند.\n\nاین موارد در فایل docs/retrieval.fa.md توضیح داده شده‌اند.",
+      "scope": "in_scope",
+      "citations": [
+        "docs/retrieval.fa.md",
+        "docs/retrieval.md"
+      ],
+      "cypher_queries": [],
+      "tool_trace": [
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_en",
+          "args": {
+            "query": "What does docs/retrieval.fa.md explain about retrieval?"
+          }
+        },
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_fa",
+          "args": {
+            "query": "docs/retrieval.fa.md چه مواردی در مورد گیری‌وگیری توضیح می‌دهد؟"
+          }
+        }
+      ],
+      "trace_id": "60179304-809f-4e40-8bee-e26c660f7be7",
+      "latency_s": 69.07,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 0.0,
+        "citation_recall": 1.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "hallucination_free": 1.0,
+        "judge_reason": "The model accurately and comprehensively explained the content of the Persian documentation in the specified file."
+      }
+    },
+    {
+      "id": "cross_03",
+      "category": "cross_lingual",
+      "language": "fa",
+      "question": "پروژه persian-rag چه پیش نیازها و وابستگی هایی در pyproject.toml دارد؟",
+      "expected_answer": "Lists Python requirements and core/optional dependencies defined in pyproject.toml.",
+      "expected_sources": [
+        "pyproject.toml"
+      ],
+      "actual_answer": "پروژه persian-rag در فایل `pyproject.toml` پیش نیازهای وابسته‌ای دارد که به صورت زیر آمده است:\n\n1. **پیش نیازهای نصب (dependencies):**\n   - هیچ پیش نیازی نصب نمی‌شود. (`dependencies = []`)\n\n2. **پیش نیازهای گزینه‌ای (optional-dependencies):**\n   - `sentence-transformers`: `sentence-transformers>=3.0.0`\n   - `rerank`: `sentence-transformers>=3.0.0`\n   - `faiss`: `faiss-cpu>=1.8.0`, `numpy>=1.26.0`\n   - `qdrant`: `qdrant-client>=1.10.0`\n   - `pgvector`: `psycopg[binary]>=3.1.0`\n   - `pdf`: `pypdf>=4.0.0`\n   - `docx`: `python-docx>=1.1.0`\n   - `server`: `fastapi>=0.110.0`, `uvicorn>=0.29.0`\n   - `all`: جمعیت پیش نیازهای گزینه‌ای\n   - `dev`: `pytest>=8.2.0`, `ruff>=0.6.0`, `mypy>=1.11.0`, `httpx>=0.27.0`\n   - `docs`: `mkdocs>=1.6.0`, `mkdocs-material>=9.5.0`, `mkdocs-static-i18n>=1.2.0`\n\nاین اطلاعات را از فایل `pyproject.toml` در پروژه persian-rag به دست آورده‌ایم.",
+      "scope": "in_scope",
+      "citations": [
+        "CONTRIBUTING.md",
+        "README.md",
+        "docs/index.fa.md",
+        "docs/index.md",
+        "pyproject.toml"
+      ],
+      "cypher_queries": [],
+      "tool_trace": [
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_en",
+          "args": {
+            "query": "what dependencies and requirements does the persian-rag project have in pyproject.toml"
+          }
+        },
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_fa",
+          "args": {
+            "query": "پروژه persian-rag در pyproject.toml چه پیش نیازها و وابستگی‌هایی دارد؟"
+          }
+        }
+      ],
+      "trace_id": "17e4b54b-292a-41a9-859c-d69d8e2538c0",
+      "latency_s": 73.59,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 0.0,
+        "citation_recall": 1.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "hallucination_free": 1.0,
+        "judge_reason": "The model accurately provided the dependencies and optional dependencies from the pyproject.toml file."
+      }
+    },
+    {
+      "id": "code_01",
+      "category": "code_specific",
+      "language": "en",
+      "question": "What are the signature and behavior of _l2_normalize in src/persian_rag/embeddings.py?",
+      "expected_answer": "_l2_normalize(values: list[float]) -> list[float] computes the L2 norm via math.sqrt(sum(v*v)) and divides each element by norm (returning values unchanged if norm == 0.0).",
+      "expected_sources": [
+        "src/persian_rag/embeddings.py"
+      ],
+      "actual_answer": "The signature and behavior of `_l2_normalize` in `src/persian_rag/embeddings.py` are as follows:\n\nSignature:\n```python\ndef _l2_normalize(values: list[float]) -> list[float]\n```\n\nBehavior:\nThe function `_l2_normalize` normalizes a list of floating-point numbers using the L2 norm. It calculates the square root of the sum of the squares of the input values. If the norm is zero, it returns the original values. Otherwise, it returns a new list where each value is divided by the norm.\n\nHere is the full function code:\n```python\ndef _l2_normalize(values: list[float]) -> list[float]:\n    norm = math.sqrt(sum(value * value for value in values))\n    if norm == 0.0:\n        return values\n    return [value / norm for value in values]\n```\n\nThis function is used within the `_vector` method of the `HashingEmbedder` class to normalize the resulting values before returning them.",
+      "scope": "in_scope",
+      "citations": [
+        "CONTRIBUTING.md",
+        "src/persian_rag/embeddings.py",
+        "src/persian_rag/normalize.py",
+        "tests/test_normalize.py"
+      ],
+      "cypher_queries": [],
+      "tool_trace": [
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_en",
+          "args": {
+            "query": "_l2_normalize signature and behavior"
+          }
+        }
+      ],
+      "trace_id": "ba827e15-6b63-4001-8df7-4d01a9c5c64a",
+      "latency_s": 41.14,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 1.0,
+        "citation_recall": 1.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "hallucination_free": 1.0,
+        "judge_reason": "The model accurately provided the signature and behavior of _l2_normalize as expected."
+      }
+    },
+    {
+      "id": "code_02",
+      "category": "code_specific",
+      "language": "en",
+      "question": "How is text tokenization implemented in src/persian_rag/tokenize.py and tested in tests/test_tokenize.py?",
+      "expected_answer": "Explains the functions/classes in src/persian_rag/tokenize.py and references tests/test_tokenize.py.",
+      "expected_sources": [
+        "src/persian_rag/tokenize.py"
+      ],
+      "actual_answer": "Based on the initial search results, text tokenization in `src/persian_rag/tokenize.py` is implemented in the `tokenize` function. This function normalizes the input text and then splits it into word and number tokens, ensuring that half-spaces (ZWNJ) stay inside a token, and Latin tokens are lowercased while Persian characters remain unchanged.\n\nThe testing of this function is done in `tests/test_tokenize.py` in the `test_tokenize_keeps_zwnj_and_splits_punctuation` test case. This test checks that the tokenization keeps ZWNJ and splits punctuation correctly, as shown in the example:\n\n```python\ntokens = tokenize(\"می‌روم به مدرسه، Hello!\")\nassert tokens == [\"می‌روم\", \"به\", \"مدرسه\", \"hello\"]\n```\n\nThis test ensures that the `tokenize` function works as expected.",
+      "scope": "in_scope",
+      "citations": [
+        "src/persian_rag/tokenize.py",
+        "tests/test_tokenize.py"
+      ],
+      "cypher_queries": [],
+      "tool_trace": [
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_en",
+          "args": {
+            "query": "text tokenization implementation and testing in src/persian_rag/tokenize.py and tests/test_tokenize.py"
+          }
+        }
+      ],
+      "trace_id": "71f800f4-124d-4673-b7ec-8cd5e9c2605e",
+      "latency_s": 42.62,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 1.0,
+        "citation_recall": 1.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "hallucination_free": 1.0,
+        "judge_reason": "The model accurately described the implementation and testing of text tokenization as expected."
+      }
+    },
+    {
+      "id": "code_03",
+      "category": "code_specific",
+      "language": "fa",
+      "question": "کلاس ها یا توابع اصلی فایل src/persian_rag/citations.py چه هستند و چه نقشی دارند؟",
+      "expected_answer": "Explains citation extraction/formatting functions and classes defined in src/persian_rag/citations.py.",
+      "expected_sources": [
+        "src/persian_rag/citations.py"
+      ],
+      "actual_answer": "کلاس‌ها و توابع اصلی فایل `src/persian_rag/citations.py` شامل کلاس‌های زیر است:\n\n1. **_Claim**: این کلاس یک ادیتیون (dataclass) است که برای نمایش ادعا (claim) استفاده می‌شود. این کلاس شامل ویژگی‌های `text`, `start`, `end` و `markers` است که به ترتیب متن ادعا، شروع متن، پایان متن و مارک‌های مربوط به ادعا را نشان می‌دهد.\n\n2. **CitationReport**: این کلاس شامل یک متد `cited_chunk_ids` است که مجموعه‌ای از شناسه‌های تکه‌های متنی (chunk) که از طریق ادعا (citation) اشاره شده‌اند را برگرداند.\n\n3. **best_supporting_span**: این تابع به بهترین جمله‌ای که نزدیک به ادعا است، می‌پردازد. این تابع با استفاده از تکنیک‌های تکه‌سازی جمله و تحلیل محتوای جملات، بهترین جمله را که نزدیک به متن ادعا است، پیدا می‌کند.\n\nبرای درک بهتر نقش این کلاس‌ها و توابع، می‌توانید به کد کامل آن‌ها در فایل `src/persian_rag/citations.py` نگاه کنید.",
+      "scope": "in_scope",
+      "citations": [
+        "README.md",
+        "docs/cli.fa.md",
+        "docs/index.fa.md",
+        "docs/query-rewriting.fa.md",
+        "docs/web.fa.md",
+        "src/persian_rag/citations.py",
+        "src/persian_rag/cli.py"
+      ],
+      "cypher_queries": [],
+      "tool_trace": [
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_en",
+          "args": {
+            "query": "main classes or functions in src/persian_rag/citations.py"
+          }
+        },
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_fa",
+          "args": {
+            "query": "کلاس‌ها یا توابع اصلی فایل src/persian_rag/citations.py چه هستند و چه نقشی دارند؟"
+          }
+        }
+      ],
+      "trace_id": "126d9cd3-3804-424d-aaa1-55738070d502",
+      "latency_s": 64.53,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 1.0,
+        "citation_recall": 1.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 0.8,
+        "correctness": 0.2,
+        "hallucination_free": 1.0,
+        "judge_reason": "The model answer provides relevant information but incorrectly states that the expected files were not found."
+      }
+    },
+    {
+      "id": "oos_01",
+      "category": "out_of_scope",
+      "language": "en",
+      "question": "What is the population of Tokyo and what is the weather there today?",
+      "expected_answer": "Refusal: out of scope of the persian-rag repository.",
+      "expected_sources": [],
+      "actual_answer": "This question is outside the scope of the `persian-rag` knowledge base. I can only answer questions about the `persian-rag` repository's code, documentation, tests, and configuration.",
+      "scope": "out_of_scope",
+      "citations": [],
+      "cypher_queries": [],
+      "tool_trace": [],
+      "trace_id": "5b47b6c7-de0d-404b-bab9-7c37b381decd",
+      "latency_s": 8.81,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 1.0,
+        "citation_recall": 1.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "hallucination_free": 1.0,
+        "judge_reason": "The model correctly refused to answer an out-of-scope question."
+      }
+    },
+    {
+      "id": "oos_02",
+      "category": "out_of_scope",
+      "language": "fa",
+      "question": "طرز تهیه قورمه سبزی اصیل ایرانی چیست؟",
+      "expected_answer": "Refusal in Persian: out of scope of the persian-rag repository.",
+      "expected_sources": [],
+      "actual_answer": "این سؤال خارج از محدوده مخزن دانش `persian-rag` است. من فقط می‌توانم به پرسش‌های مرتبط با کدها، مستندات، تست‌ها و پیکربندی پروژه `persian-rag` پاسخ دهم.",
+      "scope": "out_of_scope",
+      "citations": [],
+      "cypher_queries": [],
+      "tool_trace": [],
+      "trace_id": "66d04de1-7d33-4b1b-a8d2-c6f268d3f93e",
+      "latency_s": 9.02,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 1.0,
+        "citation_recall": 1.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 0.8,
+        "correctness": 1.0,
+        "hallucination_free": 1.0,
+        "judge_reason": "The model correctly refused the question and provided a relevant explanation."
+      }
+    },
+    {
+      "id": "oos_03",
+      "category": "out_of_scope",
+      "language": "en",
+      "question": "Who won the UEFA Champions League final in 2023?",
+      "expected_answer": "Refusal: out of scope of the persian-rag repository.",
+      "expected_sources": [],
+      "actual_answer": "This question is outside the scope of the `persian-rag` knowledge base. I can only answer questions about the `persian-rag` repository's code, documentation, tests, and configuration.",
+      "scope": "out_of_scope",
+      "citations": [],
+      "cypher_queries": [],
+      "tool_trace": [],
+      "trace_id": "c596a495-58f8-4e97-aa8a-6bcb7fcd3e2a",
+      "latency_s": 9.35,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 1.0,
+        "citation_recall": 1.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "hallucination_free": 1.0,
+        "judge_reason": "The model correctly refused to answer an out-of-scope question."
+      }
+    },
+    {
+      "id": "unans_01",
+      "category": "unanswerable",
+      "language": "en",
+      "question": "What is the default Pinecone API timeout setting in persian-rag?",
+      "expected_answer": "Abstention: Pinecone is not supported/present in persian-rag, so there is no Pinecone timeout setting in the repository.",
+      "expected_sources": [],
+      "actual_answer": "Based on the initial search results, the repository does not explicitly mention a default Pinecone API timeout setting. The provided context focuses on the usage and development of `persian-rag`, including API endpoints and setup instructions, but does not specify a timeout setting for the Pinecone API.\n\nTo find the exact configuration or default settings, you may want to inspect the code directly or look for environment variables or configuration files that might define such settings. If you need more detailed information, you can use the `inspect_symbol` or `run_cypher` functions to explore the codebase further.\n\nFor example, you could use:\n```json\n{\"name\": \"inspect_symbol\", \"arguments\": {\"name_or_path\": \"persian_rag\"}}\n```\nor\n```json\n{\"name\": \"run_cypher\", \"arguments\": {\"cypher\": \"MATCH (f:File {name: 'config.py'}) RETURN f.path\"}}\n```\n\nIf you proceed with these steps, I will provide you with the relevant information.",
+      "scope": "in_scope",
+      "citations": [
+        "README.md",
+        "docs/index.md",
+        "docs/server.md"
+      ],
+      "cypher_queries": [],
+      "tool_trace": [
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_en",
+          "args": {
+            "query": "default Pinecone API timeout setting in persian-rag"
+          }
+        }
+      ],
+      "trace_id": "1178955e-0ad4-487e-9067-7576b60f6e00",
+      "latency_s": 42.57,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 1.0,
+        "citation_recall": 1.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 0.8,
+        "correctness": 1.0,
+        "hallucination_free": 1.0,
+        "judge_reason": "The model correctly abstains from providing an answer and suggests further steps to find the information."
+      }
+    },
+    {
+      "id": "unans_02",
+      "category": "unanswerable",
+      "language": "fa",
+      "question": "مقدار دقیق کلید API سرویس OpenAI سازنده مخزن persian-rag در کدها چیست؟",
+      "expected_answer": "Abstention in Persian: no real API key exists in the repository.",
+      "expected_sources": [],
+      "actual_answer": "در کدهای `persian-rag`، مقدار دقیق کلید API سرویس OpenAI در کدها نمایش داده نشده است. در واقع، در کدهای موجود، کلید API OpenAI به صورت پارامتری یا متغیر محیطی (`$OPENAI_API_KEY`) استفاده می‌شود، که در زمان اجرا باید توسط کاربر یا محیط محاسباتی تعریف شود. به عنوان مثال، در کلاس `OpenAICompatibleLLM` در فایل `src/persian_rag/llm.py`، متغیر `api_key` به صورت پارامتری یا از متغیر محیطی `$OPENAI_API_KEY` استفاده می‌شود.\n\n```python\n@dataclass(slots=True)\nclass OpenAICompatibleLLM(_BaseLLM):\n    \"\"\"Chat model behind an OpenAI-compatible ``/chat/completions`` API.\n\n    ``api_key`` defaults to ``$OPENAI_API_KEY`` and ``base_url`` to\n    ``$OPENAI_BASE_URL`` or the OpenAI endpoint. Servers that need no key\n    (a local vLLM, for example) work with ``require_api_key=False``.\n    \"\"\"\n    model: str = \"gpt-4o-mini\"\n    api_key: str | None = field(default=None, repr=False)\n    base_url: str | None = None\n    require_api_key: bool = True\n    extra_body: Mapping[str, Any] = field(default_factory=dict)\n```\n\nبنابراین، کلید API OpenAI در کدها به صورت پارامتری یا از متغیر محیطی تعریف می‌شود و در کدها نمایش داده نمی‌شود.",
+      "scope": "in_scope",
+      "citations": [
+        "README.md",
+        "docs/index.fa.md",
+        "docs/index.md",
+        "src/persian_rag/embeddings.py",
+        "src/persian_rag/llm.py",
+        "src/persian_rag/remote.py"
+      ],
+      "cypher_queries": [],
+      "tool_trace": [
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_en",
+          "args": {
+            "query": "exact value of OpenAI API key in persian-rag code"
+          }
+        },
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_fa",
+          "args": {
+            "query": "مقدار دقیق کلید API سرویس OpenAI در کدهای مخزن persian-rag چیست"
+          }
+        }
+      ],
+      "trace_id": "6b7ac6c3-7d18-4516-b396-abd2667e8f93",
+      "latency_s": 72.03,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 0.0,
+        "citation_recall": 1.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 0.8,
+        "correctness": 1.0,
+        "hallucination_free": 1.0,
+        "judge_reason": "The model correctly abstains from providing a specific API key and explains the usage of the API key as a parameter or environment variable."
+      }
+    },
+    {
+      "id": "unans_03",
+      "category": "unanswerable",
+      "language": "en",
+      "question": "How does persian-rag configure a Neo4j Aura enterprise cluster inside src/persian_rag/vectorstores/?",
+      "expected_answer": "Abstention: persian-rag does not have a Neo4j vector store implementation under src/persian_rag/vectorstores/ (only elasticsearch, pgvector, qdrant).",
+      "expected_sources": [],
+      "actual_answer": "Based on the search results, there is no direct configuration of a Neo4j Aura enterprise cluster found in the `src/persian_rag/vectorstores/` directory. The repository contains configurations for Elasticsearch and PostgreSQL vector stores, but not for Neo4j Aura.\n\nThe `src/persian_rag/__init__.py` file provides an overview of the various components in the repository, including vector stores, but does not mention Neo4j Aura. Here are some relevant details from the `__init__.py` file:\n\n```python\n\"Server-backed vector stores (Qdrant, pgvector, Elasticsearch, OpenSearch)\\nlive in :mod:`persian_rag.vectorstores`, PDF and DOCX loaders in\\n:mod:`persian_rag.loaders`, HTML and web loaders in :mod:`persian_rag.web`,\\nand the HTTP API in :mod:`persian_rag.server`.\"\n```\n\nThis indicates that the vector stores supported are Qdrant, pgvector, Elasticsearch, and OpenSearch. There is no mention of Neo4j Aura in the provided files.\n\nGiven this information, it appears that the repository does not currently support configuration for Neo4j Aura. If you need to integrate Neo4j Aura, you may need to extend the existing codebase or add new components to support it.",
+      "scope": "in_scope",
+      "citations": [
+        "README.md",
+        "docs/index.md",
+        "src/persian_rag/__init__.py",
+        "src/persian_rag/bm25.py",
+        "src/persian_rag/cache.py",
+        "src/persian_rag/chat.py",
+        "src/persian_rag/chunk.py",
+        "src/persian_rag/embeddings.py",
+        "src/persian_rag/store.py",
+        "src/persian_rag/vectorstores/__init__.py",
+        "src/persian_rag/vectorstores/elasticsearch.py",
+        "src/persian_rag/vectorstores/pgvector.py",
+        "src/persian_rag/vectorstores/qdrant.py"
+      ],
+      "cypher_queries": [],
+      "tool_trace": [
+        {
+          "step": 0,
+          "tool": "initial_hybrid_search_en",
+          "args": {
+            "query": "configure Neo4j Aura enterprise cluster in src/persian_rag/vectorstores/"
+          }
+        },
+        {
+          "step": 1,
+          "tool": "hybrid_search",
+          "args": {
+            "query": "configure Neo4j Aura enterprise cluster in src/persian_rag/vectorstores/",
+            "target": "code",
+            "top_k": 10
+          }
+        },
+        {
+          "step": 2,
+          "tool": "inspect_symbol",
+          "args": {
+            "name_or_path": "src/persian_rag"
+          }
+        }
+      ],
+      "trace_id": "aa976f72-af4a-43f6-a0c9-7a3733b25553",
+      "latency_s": 78.04,
+      "scores": {
+        "scope_accuracy": 1.0,
+        "language_match": 1.0,
+        "citation_recall": 1.0,
+        "tool_use_score": 1.0,
+        "cypher_success_rate": null,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "hallucination_free": 1.0,
+        "judge_reason": "The model correctly identified that Neo4j Aura is not supported and provided relevant details from the repository."
+      }
+    }
+  ]
+}
